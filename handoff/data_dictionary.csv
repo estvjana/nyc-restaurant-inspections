@@ -1,4 +1,4 @@
-Variable Name,Data Type,DOHYM Definitions,Alternative Definitions
+Variable Name,Data Type,DOHMH Definitions,Alternative Definitions
 CAMIS,int64,"This is an unique identifier for the entity (restaurant); 10-digit integer, static per restaurant permit",Restaurant's unique ID
 DBA,object,"This field represents the name (doing business as) of the entity (restaurant); Public business name, may change at discretion of restaurant owner",The name the restaurant operates as
 BORO,object,Borough in which the entity (restaurant) is located.;• 1 = MANHATTAN • 2 = BRONX • 3 = BROOKLYN • 4 = QUEENS • 5 = STATEN ISLAND • Missing; NOTE: There may be discrepancies between zip code and listed boro due to differences in an establishment's mailing address and physical location,Borough where restaurant is located
