@@ -6,4 +6,4 @@ __pycache__/
 .venv/
 *.csv
 !handoff/
-!handoff/*.csv
+!handoff/*.csvhandoff/restaurants_prepared.csv

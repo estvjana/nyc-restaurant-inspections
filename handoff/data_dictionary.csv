@@ -1,31 +1,31 @@
 Variable Name,Data Type,DOHMH Definitions,Alternative Definitions
 CAMIS,int64,"This is an unique identifier for the entity (restaurant); 10-digit integer, static per restaurant permit",Restaurant's unique ID
-DBA,object,"This field represents the name (doing business as) of the entity (restaurant); Public business name, may change at discretion of restaurant owner",The name the restaurant operates as
-BORO,object,Borough in which the entity (restaurant) is located.;• 1 = MANHATTAN • 2 = BRONX • 3 = BROOKLYN • 4 = QUEENS • 5 = STATEN ISLAND • Missing; NOTE: There may be discrepancies between zip code and listed boro due to differences in an establishment's mailing address and physical location,Borough where restaurant is located
-BUILDING,object,Building number for establishment (restaurant) location,Building number of restaurant's location
-STREET,object,Street name for establishment (restaurant) location,Street name of restaurant's location
-ZIPCODE,object,Zip code of establishment (restaurant) location,Zipcode of restaurant's location
-PHONE,object,Phone Number; Phone number provided by restaurant owner/manager,Restaurant's phone number
-CUISINE DESCRIPTION,object,This field describes the entity (restaurant) cuisine. ; Optional field provided by provided by restaurant owner/manager,Type of cuisine served; updated with an Unknown value for missing values
-INSPECTION DATE,datetime64[ns],This field represents the date of inspection; NOTE: Inspection dates of 1/1/1900 mean an establishment has not yet had an inspection,Date of inspection
-ACTION,object,This field represents the actions that is associated with each restaurant inspection. ; • Violations were cited in the following area(s). • No violations were recorded at the time of this inspection. • Establishment re-opened by DOHMH • Establishment re-closed by DOHMH • Establishment Closed by DOHMH. Violations were cited in the following area(s) and those requiring immediate action were addressed. • Missing = not yet inspected,What was done as a result of the inspection
-VIOLATION CODE,object,Violation code associated with an establishment (restaurant) inspection,Code of violation given to restaurant
-VIOLATION DESCRIPTION,object,Violation description associated with an establishment (restaurant) inspection,In-depth description of violation given
-CRITICAL FLAG,object,Indicator of critical violation; • Critical • Not Critical • Not Applicable; Critical violations are those most likely to contribute to food-borne illness,Likelihood of violation to contribute to food-borne illness
+DBA,str,"This field represents the name (doing business as) of the entity (restaurant); Public business name, may change at discretion of restaurant owner",The name the restaurant operates as
+BORO,str,Borough in which the entity (restaurant) is located.;• 1 = MANHATTAN • 2 = BRONX • 3 = BROOKLYN • 4 = QUEENS • 5 = STATEN ISLAND • Missing; NOTE: There may be discrepancies between zip code and listed boro due to differences in an establishment's mailing address and physical location,Borough where restaurant is located
+BUILDING,str,Building number for establishment (restaurant) location,Building number of restaurant's location
+STREET,str,Street name for establishment (restaurant) location,Street name of restaurant's location
+ZIPCODE,str,Zip code of establishment (restaurant) location,Zipcode of restaurant's location
+PHONE,str,Phone Number; Phone number provided by restaurant owner/manager,Restaurant's phone number
+CUISINE DESCRIPTION,str,This field describes the entity (restaurant) cuisine. ; Optional field provided by provided by restaurant owner/manager,Type of cuisine served; updated with an Unknown value for missing values
+INSPECTION DATE,datetime64[us],This field represents the date of inspection; NOTE: Inspection dates of 1/1/1900 mean an establishment has not yet had an inspection,Date of inspection
+ACTION,str,This field represents the actions that is associated with each restaurant inspection. ; • Violations were cited in the following area(s). • No violations were recorded at the time of this inspection. • Establishment re-opened by DOHMH • Establishment re-closed by DOHMH • Establishment Closed by DOHMH. Violations were cited in the following area(s) and those requiring immediate action were addressed. • Missing = not yet inspected,What was done as a result of the inspection
+VIOLATION CODE,str,Violation code associated with an establishment (restaurant) inspection,Code of violation given to restaurant
+VIOLATION DESCRIPTION,str,Violation description associated with an establishment (restaurant) inspection,In-depth description of violation given
+CRITICAL FLAG,str,Indicator of critical violation; • Critical • Not Critical • Not Applicable; Critical violations are those most likely to contribute to food-borne illness,Likelihood of violation to contribute to food-borne illness
 SCORE,float64,Total score for a particular inspection; Scores are updated based on adjudication results,Restaurant's inspection rating
-GRADE,object,Grade associated with the inspection; • N = Not Yet Graded• A = Grade A• B = Grade B• C = Grade C• Z = Grade Pending• P= Grade Pending issued on re-opening following an initial inspection that resulted in a closure,Restaurant's inspection grade
-GRADE DATE,datetime64[ns],The date when the current grade was issued to the entity (restaurant),Date grade was issued to restaurant
-RECORD DATE,datetime64[ns],The date when the extract was run to produce this data set,Date data was extracted for dataset
-INSPECTION TYPE,object,A combination of the inspection program and the type of inspection performed; See Data Dictionary for full list of expected values,Inspection program and type performed
+GRADE,str,Grade associated with the inspection; • N = Not Yet Graded• A = Grade A• B = Grade B• C = Grade C• Z = Grade Pending• P= Grade Pending issued on re-opening following an initial inspection that resulted in a closure,Restaurant's inspection grade
+GRADE DATE,datetime64[us],The date when the current grade was issued to the entity (restaurant),Date grade was issued to restaurant
+RECORD DATE,datetime64[us],The date when the extract was run to produce this data set,Date data was extracted for dataset
+INSPECTION TYPE,str,A combination of the inspection program and the type of inspection performed; See Data Dictionary for full list of expected values,Inspection program and type performed
 Latitude,float64,,Coordinate expressing North - South position of location
 Longitude,float64,,Coordinate expressing West - East position of location
-Community Board,object,,Board number of community board
-Council District,object,,Council that oversees a specific district across the five boroughs
-Census Tract,object,,Census location containing demographic population information of a given area
-BIN,object,,Building Identification Number; unique code for city's buildings
-BBL,object,,"Borough-Block-Lot; unique 10 digit identifier for each NYC tax lot. Combines borough number, block number, and lot number."
-NTA,object,,Neighborhood Tabulation Area; statistically defined neighborhood used to report health and social datd
-Location,object,,Geographic coordinate of establishment
+Community Board,str,,Board number of community board
+Council District,str,,Council that oversees a specific district across the five boroughs
+Census Tract,str,,Census location containing demographic population information of a given area
+BIN,str,,Building Identification Number; unique code for city's buildings
+BBL,str,,"Borough-Block-Lot; unique 10 digit identifier for each NYC tax lot. Combines borough number, block number, and lot number."
+NTA,str,,Neighborhood Tabulation Area; statistically defined neighborhood used to report health and social datd
+Location,str,,Geographic coordinate of establishment
 SOURCE_ROW_ID,int64,,ow number in the original file (1 = first data row). Use it to trace any row back to the raw data.
 AWAITING_INSPECTION,bool,,True when INSPECTION DATE is 1900-01-01 (restaurant not inspected yet). The row and the date are kept.
 BORO_UNKNOWN,bool,,True when BORO is 0 (unknown borough). BORO keeps its original value.
